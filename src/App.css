@@ -1,0 +1,86 @@
+#root {
+  width: 100%;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2.5rem clamp(1.5rem, 3vw, 3rem) 4rem;
+}
+
+.app-header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.app-kicker {
+  margin: 0 0 0.35rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #6a4c39;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 4vw, 3.6rem);
+  color: #1f1510;
+  font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+}
+
+.app-subtitle {
+  margin: 0.5rem 0 0;
+  max-width: 640px;
+  color: #5b4333;
+}
+
+.app-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.tab-button {
+  border: 1px solid rgba(36, 28, 23, 0.2);
+  background: rgba(255, 255, 255, 0.6);
+  color: #2a1e17;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+.tab-button.active {
+  background: #241c17;
+  color: #f7efe6;
+  border-color: #241c17;
+}
+
+.app-main {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.app-content {
+  min-width: 0;
+}
+
+.app-sidebar {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.lw-page {
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .app-main {
+    grid-template-columns: minmax(0, 2.4fr) minmax(240px, 1fr);
+    align-items: start;
+  }
+}
